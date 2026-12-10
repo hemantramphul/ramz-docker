@@ -161,13 +161,13 @@ docker run -d --name hello -p 5000:5000 hello-ramz
 
 Useful commands:
 
-| Command | What it does |
-| --- | --- |
-| `docker ps` | Show running containers |
-| `docker logs hello` | Show what the app prints |
-| `docker stop hello` | Stop the container |
-| `docker start hello` | Start it again |
-| `docker rm hello` | Delete the stopped container |
+| Command              | What it does                 |
+| -------------------- | ---------------------------- |
+| `docker ps`          | Show running containers      |
+| `docker logs hello`  | Show what the app prints     |
+| `docker stop hello`  | Stop the container           |
+| `docker start hello` | Start it again               |
+| `docker rm hello`    | Delete the stopped container |
 
 Error "name already in use"? Stop and delete the old container first: `docker stop hello`, then `docker rm hello`.
 
@@ -251,6 +251,17 @@ CMD ["gunicorn", "--bind", "0.0.0.0:5000", "app:app"]
 ```
 
 `app:app` means "the `app` object in the file `app.py`".
+
+## Get the code
+
+The full code of this guide is on GitHub: [hemantramphul/ramz-docker](https://github.com/hemantramphul/ramz-docker).
+
+```powershell
+git clone https://github.com/hemantramphul/ramz-docker.git
+cd ramz-docker
+docker build -t hello-ramz .
+docker run -p 5000:5000 hello-ramz
+```
 
 ## Summary
 

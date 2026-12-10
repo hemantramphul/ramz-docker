@@ -2,6 +2,8 @@
 
 A tiny Flask web app that runs in a Docker container and shows "Hello from Ramz!" at http://localhost:5000.
 
+![Dockerize a Python App on Windows: A Step-by-Step Guide for Beginners](blog/images/image.png)
+
 ## Prerequisites
 
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/) installed and **running**

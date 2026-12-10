@@ -1,4 +1,4 @@
-# Dockerize a Python App on Windows: A Step-by-Step Guide for Beginners
+# Dockerize a Python app on Windows: A step-by-step guide for beginners
 
 A tiny Flask web app that runs in a Docker container and shows "Hello from Ramz!" at http://localhost:5000.
 

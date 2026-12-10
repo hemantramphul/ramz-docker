@@ -1,4 +1,4 @@
-# Dockerize a Python App on Windows: A Step-by-Step Guide for Beginners
+# Dockerize a Python app on Windows: A step-by-step guide for beginners
 
 Have you ever heard "It works on my computer, but not on yours"? This happens when computers have different setups. For example, one has Python 3.12 and another has Python 3.9.
 
@@ -159,13 +159,13 @@ docker run -d --name hello -p 5000:5000 hello-ramz
 
 Useful commands:
 
-| Command | What it does |
-| --- | --- |
-| `docker ps` | Show running containers |
-| `docker logs hello` | Show what the app prints |
-| `docker stop hello` | Stop the container |
-| `docker start hello` | Start it again |
-| `docker rm hello` | Delete the stopped container |
+| Command              | What it does                 |
+| -------------------- | ---------------------------- |
+| `docker ps`          | Show running containers      |
+| `docker logs hello`  | Show what the app prints     |
+| `docker stop hello`  | Stop the container           |
+| `docker start hello` | Start it again               |
+| `docker rm hello`    | Delete the stopped container |
 
 Error "name already in use"? Stop and delete the old container first: `docker stop hello`, then `docker rm hello`.
 
@@ -260,4 +260,4 @@ Well done! You:
 - ran it as a container
 - learned to manage it, share it and fix the PATH error
 
-You can use the same steps for any Python web app. Next, you can learn **Docker Compose** to run your app with a database.
+You can use the same steps for any Python web app. Next, you can learn **[Docker Compose](<Docker Compose on Windows A Simple CRUD App with Python and PostgreSQL.md>)** to run your app with a database.

@@ -1,7 +1,5 @@
 # Dockerize a Python App on Windows: A Step-by-Step Guide for Beginners
 
-Dec 9, 2026 · @Hemant Ramphul
-
 Have you ever heard "It works on my computer, but not on yours"? This happens when computers have different setups. For example, one has Python 3.12 and another has Python 3.9.
 
 Docker solves this. It puts your app and everything it needs into one package. That package runs the same way on every computer.
@@ -273,4 +271,4 @@ Well done! You:
 - ran it as a container
 - learned to manage it, share it and fix the PATH error
 
-You can use the same steps for any Python web app. Next, you can learn **Docker Compose** to run your app with a database. You can also learn **GitHub Actions** to build your image automatically.
+You can use the same steps for any Python web app. Next, you can learn **[Docker Compose](https://github.com/hemantramphul/ramz-docker/blob/docker-compose/blog/Docker%20Compose%20on%20Windows%20A%20Simple%20CRUD%20App%20with%20Python%20and%20PostgreSQL.md)** to run your app with a database.

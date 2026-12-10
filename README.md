@@ -1,4 +1,4 @@
-# hello-ramz
+# Dockerize a Python App on Windows: A Step-by-Step Guide for Beginners
 
 A tiny Flask web app that runs in a Docker container and shows "Hello from Ramz!" at http://localhost:5000.
 
@@ -39,10 +39,10 @@ $env:Path = [Environment]::GetEnvironmentVariable('Path','Machine') + ';' + [Env
 
 **Docker isn't on PATH at all.** Find the folder that holds `docker.exe`:
 
-| Install type | Folder |
-| --- | --- |
-| Per user | `%LOCALAPPDATA%\Programs\DockerDesktop\resources\bin` |
-| All users | `C:\Program Files\Docker\Docker\resources\bin` |
+| Install type | Folder                                                |
+| ------------ | ----------------------------------------------------- |
+| Per user     | `%LOCALAPPDATA%\Programs\DockerDesktop\resources\bin` |
+| All users    | `C:\Program Files\Docker\Docker\resources\bin`        |
 
 ```powershell
 Test-Path "$env:LOCALAPPDATA\Programs\DockerDesktop\resources\bin\docker.exe"

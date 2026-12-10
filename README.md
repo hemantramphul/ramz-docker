@@ -23,6 +23,10 @@ Open http://localhost:5000, then press `Ctrl + C` to stop.
 
 After editing `app.py`, repeat steps 1 and 2.
 
+## Part 2: Docker Compose
+
+Want to add a database? [Docker Compose on Windows: A Simple CRUD App with Python and PostgreSQL](https://github.com/hemantramphul/ramz-docker/blob/docker-compose/blog/Docker%20Compose%20on%20Windows%20A%20Simple%20CRUD%20App%20with%20Python%20and%20PostgreSQL.md) runs this app with PostgreSQL and adds a notes app you can create, read, update and delete. The code is on the [`docker-compose` branch](https://github.com/hemantramphul/ramz-docker/tree/docker-compose).
+
 ## Troubleshooting (Windows)
 
 ### `docker : The term 'docker' is not recognized...`

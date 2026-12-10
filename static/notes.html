@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ramz Notes</title>
+    <style>
+      @import url("/static/css/style.css");
+    </style>
+  </head>
+  <body>
+    <h1>Ramz Notes</h1>
+
+    <!-- CREATE: type a note and press Add -->
+    <form id="add-form">
+      <input id="add-text" placeholder="Write a note" required />
+      <button>Add</button>
+    </form>
+
+    <!-- READ: the notes appear in this list -->
+    <ul id="notes"></ul>
+
+    <script src="/static/js/notes.js"></script>
+  </body>
+</html>

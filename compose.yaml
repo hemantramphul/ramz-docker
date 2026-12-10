@@ -1,0 +1,29 @@
+services:
+  # Service 1: your Flask app
+  web:
+    build: .
+    command: python crud.py
+    ports:
+      - "5000:5000"
+    environment:
+      DATABASE_URL: postgresql://ramz:secret@db:5432/ramz
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # Service 2: the PostgreSQL database
+  db:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_USER: ramz
+      POSTGRES_PASSWORD: secret
+      POSTGRES_DB: ramz
+    volumes:
+      - db-data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "ramz", "-d", "ramz"]
+      interval: 2s
+      retries: 10
+
+volumes:
+  db-data:

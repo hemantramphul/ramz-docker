@@ -1,0 +1,172 @@
+/* Dark mode colors: change them here */
+:root {
+  color-scheme: dark;
+  --bg: #0d0f16;
+  --card: #171a24;
+  --border: #2a2f3e;
+  --text: #e6e8f0;
+  --muted: #8a90a2;
+  --violet: #7c5cff;
+  --cyan: #22d3ee;
+  --red: #f87171;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Page background with two soft color glows */
+html {
+  min-height: 100%;
+  background:
+    radial-gradient(circle at 15% 0%, rgba(124, 92, 255, 0.22), transparent 45%),
+    radial-gradient(circle at 85% 15%, rgba(34, 211, 238, 0.12), transparent 40%),
+    var(--bg);
+}
+
+body {
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 56px 16px;
+  color: var(--text);
+  caret-color: var(--cyan);
+}
+
+::selection {
+  background: rgba(124, 92, 255, 0.4);
+}
+
+/* Title with a violet-to-cyan gradient */
+h1 {
+  width: fit-content;
+  margin: 0 0 28px;
+  font-size: 2.6rem;
+  letter-spacing: -0.02em;
+  background: linear-gradient(90deg, var(--violet), var(--cyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* The "Add" form and each note are cards */
+form,
+li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+form {
+  margin-bottom: 24px;
+}
+
+/* Text boxes look like plain text until you hover or click them */
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  font: inherit;
+  color: var(--text);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  outline: none;
+  transition: background 0.2s, border-color 0.2s, box-shadow 0.2s;
+}
+
+input::placeholder {
+  color: var(--muted);
+}
+
+input:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+input:focus {
+  background: var(--bg);
+  border-color: var(--violet);
+  box-shadow: 0 0 0 3px rgba(124, 92, 255, 0.25);
+}
+
+button {
+  padding: 10px 16px;
+  font: inherit;
+  font-weight: 600;
+  color: var(--text);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.15s, color 0.2s, background 0.2s, border-color 0.2s;
+}
+
+button:hover {
+  border-color: var(--violet);
+  background: rgba(124, 92, 255, 0.12);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+button:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+/* The "Add" button */
+form button {
+  color: #fff;
+  border: none;
+  background: linear-gradient(135deg, #6d4aff, #4f46e5);
+  box-shadow: 0 4px 16px rgba(109, 74, 255, 0.35);
+}
+
+form button:hover {
+  background: linear-gradient(135deg, #7d5cff, #5b52f0);
+}
+
+/* The list of notes */
+ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Each note has a color bar on the left. It turns cyan when you hover */
+li {
+  padding-left: 12px;
+  box-shadow: inset 3px 0 0 var(--violet);
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+li:hover {
+  transform: translateY(-2px);
+  border-color: #3a4054;
+  box-shadow: inset 3px 0 0 var(--cyan), 0 10px 24px rgba(0, 0, 0, 0.4);
+}
+
+/* The "Delete" button (the last button of each note) turns red */
+li button:last-child:hover {
+  color: var(--red);
+  border-color: var(--red);
+  background: rgba(248, 113, 113, 0.12);
+}
+
+/* Shown when there are no notes yet */
+ul:empty::before {
+  content: "No notes yet. Write your first one above!";
+  padding: 32px;
+  text-align: center;
+  color: var(--muted);
+  border: 1px dashed var(--border);
+  border-radius: 14px;
+}

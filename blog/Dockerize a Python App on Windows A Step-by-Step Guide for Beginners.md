@@ -1,4 +1,4 @@
-# Dockerize a Python App on Windows: A Step-by-Step Guide for Beginners
+# Dockerize a Python app on Windows: A step-by-step guide for beginners
 
 Have you ever heard "It works on my computer, but not on yours"? This happens when computers have different setups. For example, one has Python 3.12 and another has Python 3.9.
 

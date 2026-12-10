@@ -1,8 +1,8 @@
-# Docker Compose on Windows: A Simple CRUD App with Python and PostgreSQL
+# Docker Compose on Windows: A simple CRUD app with Python and PostgreSQL
 
 Dec 10, 2026 · @Hemant Ramphul
 
-In [part 1](), you put a small Flask app into Docker. It was one container.
+In [part 1](<Dockerize a Python App on Windows A Step-by-Step Guide for Beginners.md>), you put a small Flask app into Docker. It was one container.
 
 Real apps need to save data, so they use a database. Now you have two containers: your app and the database. **Docker Compose** starts them together with one command.
 

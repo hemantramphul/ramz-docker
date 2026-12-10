@@ -22,7 +22,7 @@ A small notes app that saves notes in a **PostgreSQL** database. It has a dark w
 | Update a note  | PUT    | `/notes/1` |
 | Delete a note  | DELETE | `/notes/1` |
 
-The full code is on GitHub: [hemantramphul/ramz-docker](https://github.com/hemantramphul/ramz-docker). This guide shows only the important parts.
+The full code is on GitHub: [hemantramphul/ramz-docker](https://github.com/hemantramphul/ramz-docker/tree/docker-compose). This guide shows only the important parts.
 
 The project looks like this:
 
